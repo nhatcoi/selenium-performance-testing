@@ -1,10 +1,8 @@
 # BÁO CÁO BÀI TẬP THỰC HÀNH: KIỂM THỬ TỰ ĐỘNG VỚI SELENIUM
 
 ## THÔNG TIN SINH VIÊN
-- **Họ và tên**: [Họ và tên của bạn]
-- **Mã số sinh viên**: [Mã số sinh viên của bạn]
-- **Lớp / Khóa học**: [Lớp của bạn]
-- **Môn học**: Đảm bảo chất lượng và Kiểm thử phần mềm / Kiểm thử phần mềm tự động
+- **Họ và tên**: Nguyễn Văn Nhật
+- **Mã số sinh viên**: 23010887
 
 ---
 
